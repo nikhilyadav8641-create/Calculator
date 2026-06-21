@@ -1,4 +1,4 @@
-# Calculator
+<img width="1709" height="973" alt="image" src="https://github.com/user-attachments/assets/228b46b9-cd8f-4182-8e8c-43fb54321181" /># Calculator
 
 # Calculator App
 
@@ -56,6 +56,12 @@ Calculator/
 | 20÷5+3 | 7 |
 
 ## Screenshots
+
+
+<img width="1710" height="1112" alt="Screenshot 2026-06-21 at 9 23 30 PM" src="https://github.com/user-attachments/assets/137c3c4a-50ff-4052-808f-2c1ad3841f2a" />
+<img width="1710" height="1112" alt="Screenshot 2026-06-21 at 9 24 09 PM" src="https://github.com/user-attachments/assets/4ad2d6b3-c89a-41ee-907f-501f7f8caa85" />
+
+
 
 ### Calculator UI
 
